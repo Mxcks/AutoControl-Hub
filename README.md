@@ -38,27 +38,6 @@ This repository contains optimized AutoControl settings files (`.acs` format) th
    - Use **Import Settings** → Select the `.acs` file from your desired configuration folder
    - Reload your browser
 
-### Supported Browsers
-
-- Chrome/Chromium-based browsers
-- Firefox (where extension is available)
-- Edge and other Chromium variants
-
-## 🎯 Built-in Actions
-
-These configurations include mappings for:
-
-| Action | Default Trigger | Purpose |
-|--------|-----------------|---------|
-| **Go Back** | Mouse gesture ↙ | Navigate to previous page |
-| **Go Forward** | Mouse gesture → | Navigate to next page |
-| **Close Tab** | Mouse gesture ↖ or Alt+W | Close active tab |
-| **Duplicate Tab** | Mouse gesture ↓ or Alt+D | Clone current tab |
-| **Reopen Tab** | Mouse gesture ↑ or Alt+R | Restore closed tab |
-| **Switch Left** | Left arrow or gesture | Move to left tab |
-| **Switch Right** | Right arrow or gesture | Move to right tab |
-| **New Tab** | Mouse gesture ↓ | Open new tab |
-
 ## 📂 Repository Structure
 
 ```
