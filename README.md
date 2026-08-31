@@ -22,6 +22,7 @@ This repository contains optimized AutoControl settings files (`.acs` format) th
 |-------------|----------|----------|
 | **Basic gestures + arrow keys** | Full mouse gesture support with arrow key bindings | General browsing, full control |
 | **Basic gestures w arrow keys disabled** | Mouse gestures only, arrow keys unbound | Avoid conflicts with web apps |
+| **Current settings** | Latest exported mouse gesture and controller configuration | Syncing Max's current setup to another computer |
 
 ## 🚀 Quick Start
 
@@ -46,8 +47,10 @@ AutoControl-Hub/
 ├── CONTRIBUTING.md                                    # Contribution guidelines
 ├── Basic gestures + arrow keys/
 │   └── AutoControl settings (2026-03-27).acs         # Full config with keyboard bindings
-└── Basic gestures w arrow keys disabled/
-    └── AutoControl settings (2026-03-27) (1).acs     # Gesture-only config
+├── Basic gestures w arrow keys disabled/
+│   └── AutoControl settings (2026-03-27) (1).acs     # Gesture-only config
+└── Current settings/
+    └── AutoControl settings (2026-08-31).acs         # Latest exported config
 ```
 
 ## 🛠️ Customization
@@ -157,4 +160,4 @@ These configurations are provided as-is for community use. Check the main AutoCo
 
 **Made with ❤️ by the AutoControl community**
 
-Last updated: 2026-03-27
+Last updated: 2026-08-31
